@@ -2,7 +2,7 @@
 
 I build AI that people use every day. For the past year that's been a floor-plan design platform at Dream Forge, a design-tech startup: computer vision that turns hand-drawn plans into editable drawings, LLM tools that show where every answer came from, a 3D view of the house on its real lot, and the Azure services it all runs on. It has handled 400+ floor plans so far.
 
-I can't share that code, so I've rebuilt some of the same ideas from scratch as small open-source projects, using made-up data. Each one takes on a single problem and walks through how I solved it, with tests and measurements to back it up.
+I also build small open-source projects around problems I find interesting, each running on sample data. Each one takes on a single problem and walks through how I solved it, with tests and measurements to back it up.
 
 **Portfolio:** [surya-dcode.github.io](https://surya-dcode.github.io) · **Looking for:** AI engineer, ML engineer and forward deployed engineer roles, happy to relocate
 
